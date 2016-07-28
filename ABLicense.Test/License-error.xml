@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<license xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<product>product</product>
+	<expirationDate>2014-12-11</expirationDate>
+	<owner>owner</owner>
+	<machineHash></machineHash>
+	<meta>
+		<add key="1" value="one" />
+		<add key="2" value="two" />
+	</meta>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+		<SignedInfo>
+			<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+			<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+			<Reference URI="">
+				<Transforms>
+					<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+				</Transforms>
+				<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+				<DigestValue>Jsyt97rAy0TX9J7AD0XrIyCnZAw=</DigestValue>
+			</Reference>
+		</SignedInfo>
+		<SignatureValue>RcdWJWzQZ7jGHPCbkpf7CMDgnAM0wvF1XWAxim7c+PjbxDKrrlED7GuFal6OoMIOoSwCmGNY7sK1nxBhODyD2RZF2R02e09qusxdHTejLIMf/BTi3VEm/q9HbBPHzynPFzcV/K0uafHC4dju5NpzfZHRB9//4sZ3a/u9KxYLCf4=</SignatureValue>
+	</Signature>
+</license>

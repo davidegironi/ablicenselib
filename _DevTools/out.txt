@@ -1,0 +1,264 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20160727225729
+Nome utente: DGIRONI-WIN\Davide Gironi
+Esegui come utente: DGIRONI-WIN\Davide Gironi
+Computer: DGIRONI-WIN (Microsoft Windows NT 10.0.10240.0)
+Applicazione host: powershell -Command & { [Console]::WindowWidth = 150; [Console]::WindowHeight = 50; Start-Transcript out.txt; Import-Module .\Tools\PSake\psake.psm1; Invoke-psake '.\Tools\AutoBuilder\AutoBuilder.ps1' -task TestConsole; Remove-Module psake; ; Stop-Transcript; exit $lastexitcode}
+ID processo: 7548
+PSVersion: 5.0.10240.16384
+WSManStackVersion: 3.0
+SerializationVersion: 1.1.0.1
+CLRVersion: 4.0.30319.42000
+BuildVersion: 10.0.10240.16384
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0.10240.16384
+PSRemotingProtocolVersion: 2.3
+**********************
+Trascrizione avviata. File di output: out.txt
+psake version 4.6.0
+Copyright (c) 2010-2014 James Kovacs & Contributors
+
+Executing TestConsoleSet
+$testconsole = 1
+Executing Build
+Building Release  ABLicenseLib
+
+Microsoft (R) Build Engine versione 4.6.1055.0
+[Microsoft .NET Framework versione 4.0.30319.42000]
+Copyright (C) Microsoft Corporation. Tutti i diritti riservati.
+
+Compilazione dei progetti nella soluzione uno alla volta. Per abilitare la compilazione parallela, aggiungere l'opzione "/m".
+Compilazione avviata 27/07/2016 22:57:30.
+Progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" sul nodo 1 (destinazioni: Clean;Rebuild).
+ValidateSolutionConfiguration:
+  Compilazione della configurazione di soluzione "Release|Any CPU" in corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\ABLicense.TestConsole.csproj" (2) dal progetto "D
+:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" (1) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\License-error.xml" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\private.pem" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.TestConsole.exe.con
+fig" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.TestConsole.exe" in
+ corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.TestConsole.pdb" in
+ corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\log4net.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit-console-runner.dll" in
+corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit-gui-runner.dll" in cors
+o.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.core.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.core.interfaces.dll" in
+ corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.uiexception.dll" in cor
+so.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.uikit.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.util.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.framework.dll" in corso
+.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.Test.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\nunit.framework.xml" in corso
+.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\obj\Release\ABLicense.TestConsole.csprojR
+esolveAssemblyReference.cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\obj\Release\ABLicense.TestConsole.exe" in
+ corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\obj\Release\ABLicense.TestConsole.pdb" in
+ corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\ABLicense.Test.csproj" (3) dal progetto "D:\Projects Avi
+oBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\ABLicense.TestConsole.csproj" (2) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\License-error.xml" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\private.pem" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.dll.config" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\nunit.framework.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\nunit.framework.xml" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\obj\Release\ABLicense.Test.csprojResolveAssembly
+Reference.cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\obj\Release\ABLicense.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\obj\Release\ABLicense.Test.pdb" in corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\ABLicense.csproj" (4) dal progetto "D:\Projects AvioBrain\Sof
+tware\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\ABLicense.Test.csproj" (3) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\obj\Release\ABLicense.csprojResolveAssemblyReference.
+cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\obj\Release\ABLicense.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\obj\Release\ABLicense.pdb" in corso.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\ABLicense.csproj" (destinazioni: Clean) completata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\ABLicense.Test.csproj" (destinazioni: Clean) compl
+etata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\ABLicense.TestConsole.csproj" (destinazioni
+: Clean) completata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\ABLicense.csproj" (4:3) dal progetto "D:\Projects AvioBrain\S
+oftware\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /errorreport:prompt /warn:4 /define:CODE_ANALYSIS;TR
+ACE /highentropyva+ /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\Microsoft.CSharp.dll" /reference:"
+C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.dll" /reference:"C:\Program Files (x86)\Reference Assembl
+ies\Microsoft\Framework\.NETFramework\v4.5\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework
+\v4.5\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Data.d
+ll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.dll" /reference:"C:\Program Files (x86)\Ref
+erence Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Management.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Fra
+mework\.NETFramework\v4.5\System.Security.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.
+Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.Linq.dll" /debug:pdbonly /filealig
+n:512 /optimize+ /out:obj\Release\ABLicense.dll /subsystemversion:6.00 /target:library /warnaserror+ /utf8output ABLicense.cs Helpers\ABMachineId.cs
+Helpers\ABRSAHelper.cs Helpers\ABXMLRSASignHelper.cs Objects\XMLLicense.cs Objects\XMLLicenseMeta.cs Properties\AssemblyInfo.cs "C:\Users\Davide Giro
+ni\AppData\Local\Temp\.NETFramework,Version=v4.5.AssemblyAttributes.cs"
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABLicense.dll" a "bin\Release\ABLicense.dll".
+  ABLicense -> D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.dll
+  Copia del file da "obj\Release\ABLicense.pdb" a "bin\Release\ABLicense.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\ABLicense.csproj" (destinazioni: Rebuild) completata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\ABLicense.Test.csproj" (3:3) dal progetto "D:\Projects A
+vioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /errorreport:prompt /warn:4 /define:CODE_ANALYSIS;TR
+ACE /highentropyva+ /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.dll" /reference:"C:\Prog
+ram Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib
+\ABLicenseLib\packages\NUnit.2.6.4\lib\nunit.framework.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework
+\v4.5\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.dll" /reference:"C:\Prog
+ram Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Net.dll" /debug:pdbonly /filealign:512 /optimize+ /out:obj\Release
+\ABLicense.Test.dll /subsystemversion:6.00 /target:library /warnaserror+ /utf8output ABLicenseTest.cs Properties\AssemblyInfo.cs "C:\Users\Davide Gir
+oni\AppData\Local\Temp\.NETFramework,Version=v4.5.AssemblyAttributes.cs"
+_CopyFilesMarkedCopyLocal:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.dll" a "bin\Release\ABLicense.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.2.6.4\lib\nunit.framework.dll" a "bin\Release\nunit.
+framework.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense\bin\Release\ABLicense.pdb" a "bin\Release\ABLicense.pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.2.6.4\lib\nunit.framework.xml" a "bin\Release\nunit.
+framework.xml".
+_CopyOutOfDateSourceItemsToOutputDirectoryAlways:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\License-error.xml" a "bin\Release\License-error.xml"
+.
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\LicenseKeys\private.pem" a "bin\Release\private.pem".
+_CopyAppConfigFile:
+  Copia del file da "app.config" a "bin\Release\ABLicense.Test.dll.config".
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABLicense.Test.dll" a "bin\Release\ABLicense.Test.dll".
+  ABLicense.Test -> D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.dll
+  Copia del file da "obj\Release\ABLicense.Test.pdb" a "bin\Release\ABLicense.Test.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\ABLicense.Test.csproj" (destinazioni: Rebuild) com
+pletata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\ABLicense.TestConsole.csproj" (2:2) dal progetto
+"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /platform:AnyCPU /errorreport:prompt /warn:4 /define
+:CODE_ANALYSIS;TRACE /highentropyva+ /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Te
+st.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\log4net.dll" /referen
+ce:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\Microsoft.CSharp.dll" /reference:"C:\Program Files (x86)\Refer
+ence Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\package
+s\NUnit.Runners.lite.2.6.3.20131019\lib\nunit-console-runner.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\N
+Unit.Runners.lite.2.6.3.20131019\lib\nunit-gui-runner.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Ru
+nners.lite.2.6.3.20131019\lib\nunit.core.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.
+6.3.20131019\lib\nunit.core.interfaces.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.
+3.20131019\lib\nunit.uiexception.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.2013
+1019\lib\nunit.uikit.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nun
+it.util.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Core.dll" /reference:"C:\Program F
+iles (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Referenc
+e Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NET
+Framework\v4.5\System.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Net.dll" /reference:
+"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.dll" /reference:"C:\Program Files (x86)\Reference Asse
+mblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.Linq.dll" /debug:pdbonly /filealign:512 /optimize+ /out:obj\Release\ABLicense.TestConsole.ex
+e /subsystemversion:6.00 /target:exe /warnaserror+ /utf8output Program.cs Properties\AssemblyInfo.cs "C:\Users\Davide Gironi\AppData\Local\Temp\.NETF
+ramework,Version=v4.5.AssemblyAttributes.cs"
+_CopyFilesMarkedCopyLocal:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.dll" a "bin\Release\ABLic
+ense.Test.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\log4net.dll" a "bin\
+Release\log4net.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit-console-runner
+.dll" a "bin\Release\nunit-console-runner.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit-gui-runner.dll
+" a "bin\Release\nunit-gui-runner.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.core.dll" a "b
+in\Release\nunit.core.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.core.interface
+s.dll" a "bin\Release\nunit.core.interfaces.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.uiexception.dl
+l" a "bin\Release\nunit.uiexception.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.uikit.dll" a "
+bin\Release\nunit.uikit.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.util.dll" a "b
+in\Release\nunit.util.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.dll" a "bin\Release\ABLicense.
+dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\nunit.framework.dll" a "bin\Release\nuni
+t.framework.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.Test.pdb" a "bin\Release\ABLic
+ense.Test.pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\ABLicense.pdb" a "bin\Release\ABLicense.
+pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\bin\Release\nunit.framework.xml" a "bin\Release\nuni
+t.framework.xml".
+_CopyOutOfDateSourceItemsToOutputDirectoryAlways:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.Test\License-error.xml" a "bin\Release\License-error.xml"
+.
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\LicenseKeys\private.pem" a "bin\Release\private.pem".
+_CopyAppConfigFile:
+  Copia del file da "app.config" a "bin\Release\ABLicense.TestConsole.exe.config".
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABLicense.TestConsole.exe" a "bin\Release\ABLicense.TestConsole.exe".
+  ABLicense.TestConsole -> D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\bin\Release\ABLicense.TestConsole.exe
+  Copia del file da "obj\Release\ABLicense.TestConsole.pdb" a "bin\Release\ABLicense.TestConsole.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicense.TestConsole\ABLicense.TestConsole.csproj" (destinazioni
+: Rebuild) completata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABLicenseLib\ABLicenseLib\ABLicenseLib.sln" (destinazioni: Clean;Rebuild) completata.
+
+Compilazione completata.
+    Avvisi: 0
+    Errori: 0
+
+Tempo trascorso 00:00:01.27
+
+Executing Test
+Running tests  ABLicense.Test
+NUnit-Console version 2.6.2.12296
+Copyright (C) 2002-2012 Charlie Poole.
+Copyright (C) 2002-2004 James W. Newkirk, Michael C. Two, Alexei A. Vorontsov.
+Copyright (C) 2000-2002 Philip Craig.
+All Rights Reserved.
+
+Runtime Environment -
+   OS Version: Microsoft Windows NT 6.2.9200.0
+  CLR Version: 2.0.50727.8669 ( Net 3.5 )
+
+ProcessModel: Default    DomainUsage: Single
+Execution Runtime: net-3.5
+.........
+Tests run: 9, Errors: 0, Failures: 0, Inconclusive: 0, Time: 3,6881146 seconds
+  Not run: 0, Invalid: 0, Ignored: 0, Skipped: 0
+
+
+
+Build Succeeded!
+
+----------------------------------------------------------------------
+Build Time Report
+----------------------------------------------------------------------
+Name           Duration
+----           --------
+TestConsoleSet 00:00:00.0435993
+Build          00:00:01.7207614
+Test           00:00:05.4403737
+TestConsole    00:00:00
+Total:         00:00:07.3889604
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20160727225737
+**********************
