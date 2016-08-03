@@ -5,14 +5,14 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
+using AB.License.Helpers;
+using AB.License.Objects;
 using System;
 using System.IO;
 using System.Linq;
 using System.Security.Cryptography;
 using System.Xml;
 using System.Xml.Serialization;
-using AB.License.Helpers;
-using AB.License.Objects;
 
 namespace AB.License
 {
@@ -48,7 +48,7 @@ namespace AB.License
         public ABLicense()
             : this(DefaultLicenseFilename)
         { }
-        
+
         /// <summary>
         /// Write a license, sign it if a key is provided
         /// </summary>
@@ -222,7 +222,7 @@ namespace AB.License
                 //load the xml
                 XmlDocument xmlDoc = new XmlDocument();
                 xmlDoc.LoadXml(licenseText);
-                
+
                 //try to load license
                 ret = LoadLicense(xmlDoc, licenseText, checkSignature);
             }
@@ -287,7 +287,7 @@ namespace AB.License
         public bool LoadToCurrentLicense(string licenseFilename, bool checkSignature)
         {
             XMLLicense license = LoadLicense(licenseFilename, checkSignature);
-            if(license != null)
+            if (license != null)
                 CurrentLicense = license;
             return (CurrentLicense != null ? true : false);
         }
@@ -390,7 +390,7 @@ namespace AB.License
                 XmlDocument xmlDoc = new XmlDocument();
                 xmlDoc.LoadXml(licenseText);
 
-                if(VerifySignature(xmlDoc))
+                if (VerifySignature(xmlDoc))
                     ret = true;
             }
             catch { }
@@ -460,7 +460,7 @@ namespace AB.License
         /// <returns></returns>
         public bool ValidateCurrentLicense(string product)
         {
-            if(!ValidateLicense(product, CurrentLicense))
+            if (!ValidateLicense(product, CurrentLicense))
             {
                 CurrentLicense = null;
                 return false;
@@ -576,7 +576,7 @@ namespace AB.License
         {
             return GetLicenseMachineHash(CurrentLicense);
         }
-                
+
         /// <summary>
         /// Get a license expiration date
         /// </summary>

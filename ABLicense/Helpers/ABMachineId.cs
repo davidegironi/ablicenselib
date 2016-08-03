@@ -20,7 +20,7 @@ namespace AB.License.Helpers
         public static string GetIdentifierHash()
         {
             string ret = "";
-            
+
             string mobo_id = GetPeripIdentifier("Win32_BaseBoard", "SerialNumber")
                 + GetPeripIdentifier("Win32_BaseBoard", "Model")
                 + GetPeripIdentifier("Win32_BaseBoard", "Manufacturer")
