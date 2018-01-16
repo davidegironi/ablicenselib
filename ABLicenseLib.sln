@@ -7,8 +7,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABLicense", "ABLicense\ABLi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABLicense.Test", "ABLicense.Test\ABLicense.Test.csproj", "{26203343-DD7B-4ED8-B0C4-06EF304A1901}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABLicense.TestConsole", "ABLicense.TestConsole\ABLicense.TestConsole.csproj", "{BC4804B5-3478-41B8-840A-76EB618389E1}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,10 +21,6 @@ Global
 		{26203343-DD7B-4ED8-B0C4-06EF304A1901}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{26203343-DD7B-4ED8-B0C4-06EF304A1901}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{26203343-DD7B-4ED8-B0C4-06EF304A1901}.Release|Any CPU.Build.0 = Release|Any CPU
-		{BC4804B5-3478-41B8-840A-76EB618389E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{BC4804B5-3478-41B8-840A-76EB618389E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{BC4804B5-3478-41B8-840A-76EB618389E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{BC4804B5-3478-41B8-840A-76EB618389E1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

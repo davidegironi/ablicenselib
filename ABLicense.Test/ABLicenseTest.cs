@@ -1,9 +1,9 @@
-﻿using System;
-using System.IO;
-using System.Security.Cryptography;
-using AB.License.Helpers;
+﻿using AB.License.Helpers;
 using AB.License.Objects;
 using NUnit.Framework;
+using System;
+using System.IO;
+using System.Security.Cryptography;
 
 namespace AB.License.Test
 {
@@ -14,6 +14,8 @@ namespace AB.License.Test
 
         public ABLicenseTest()
         {
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             privateKey = ABRSAHelper.GetRSAPrivateKey(File.ReadAllText("private.pem"));
         }
 
@@ -128,7 +130,7 @@ namespace AB.License.Test
             loadedLicense = ABLicense.LoadLicense(ABLicense.DefaultLicenseFilename, true);
             Assert.IsTrue(ABLicense.IsLicenseMachineHashValid(loadedLicense));
         }
-        
+
         [Test]
         public void LoadLicense_IsLicenseProduct1()
         {
@@ -137,7 +139,7 @@ namespace AB.License.Test
             Assert.IsTrue(ABLicense.IsLicenseProduct(license.Product, license));
             Assert.IsFalse(ABLicense.IsLicenseProduct("xxx", license));
         }
-        
+
         [Test]
         public void LoadLicense_IsLicenseExpired1()
         {
