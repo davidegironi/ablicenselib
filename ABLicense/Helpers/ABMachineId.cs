@@ -55,13 +55,16 @@ namespace AB.License.Helpers
             {
                 if (result == "")
                 {
-                    try
+                    if (mo[wmiProperty] != null)
                     {
-                        result = mo[wmiProperty].ToString();
-                        break;
+                        try
+                        {
+                            result = mo[wmiProperty].ToString();
+                            break;
+                        }
+                        catch
+                        { }
                     }
-                    catch
-                    { }
                 }
             }
             return result;

@@ -47,10 +47,10 @@ namespace AB.License.Test
         {
             XMLLicense license = GetLicense();
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
-            Assert.IsTrue(ABLicense.WriteLicense(license, privateKey));
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename));
-            Assert.IsTrue(ABLicense.WriteLicense(license));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
+            Assert.That(ABLicense.WriteLicense(license, privateKey), Is.EqualTo(true));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename), Is.EqualTo(true));
+            Assert.That(ABLicense.WriteLicense(license), Is.EqualTo(true));
         }
 
         [Test]
@@ -59,7 +59,7 @@ namespace AB.License.Test
             XMLLicense loadedLicense = null;
             XMLLicense license = GetLicense();
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
 
             loadedLicense = ABLicense.LoadLicense(ABLicense.DefaultLicenseFilename, true);
             Assert.That(loadedLicense, Is.Not.Null);
@@ -75,11 +75,11 @@ namespace AB.License.Test
             loadedLicense = ABLicense.LoadLicense("License-error.xml", false);
             Assert.That(loadedLicense, Is.Not.Null);
 
-            Assert.IsTrue(ABLicense.IsLicenseMachineHashValid(loadedLicense)); //void hash
+            Assert.That(ABLicense.IsLicenseMachineHashValid(loadedLicense), Is.EqualTo(true)); //void hash
             license.MachineHash = ABMachineId.GetIdentifierHash();
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
             loadedLicense = ABLicense.LoadLicense(ABLicense.DefaultLicenseFilename, true);
-            Assert.IsTrue(ABLicense.IsLicenseMachineHashValid(loadedLicense));
+            Assert.That(ABLicense.IsLicenseMachineHashValid(loadedLicense), Is.EqualTo(true));
         }
 
         [Test]
@@ -87,11 +87,11 @@ namespace AB.License.Test
         {
             XMLLicense license = GetLicense();
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
 
-            Assert.IsTrue(ABLicense.HasLicenseSignature(ABLicense.DefaultLicenseFilename));
+            Assert.That(ABLicense.HasLicenseSignature(ABLicense.DefaultLicenseFilename), Is.EqualTo(true));
             string licenseText = File.ReadAllText(ABLicense.DefaultLicenseFilename);
-            Assert.IsTrue(ABLicense.HasLicenseSignatureText(licenseText));
+            Assert.That(ABLicense.HasLicenseSignatureText(licenseText), Is.EqualTo(true));
         }
 
         [Test]
@@ -99,11 +99,11 @@ namespace AB.License.Test
         {
             XMLLicense license = GetLicense();
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
 
-            Assert.IsTrue(ABLicense.VerifySignature(ABLicense.DefaultLicenseFilename));
+            Assert.That(ABLicense.VerifySignature(ABLicense.DefaultLicenseFilename), Is.EqualTo(true));
             string licenseText = File.ReadAllText(ABLicense.DefaultLicenseFilename);
-            Assert.IsTrue(ABLicense.VerifySignatureText(licenseText));
+            Assert.That(ABLicense.VerifySignatureText(licenseText), Is.EqualTo(true));
         }
 
         [Test]
@@ -112,11 +112,11 @@ namespace AB.License.Test
             XMLLicense license = GetLicense();
             XMLLicense loadedLicense = null;
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
 
             loadedLicense = ABLicense.LoadLicense(ABLicense.DefaultLicenseFilename, true);
-            Assert.IsTrue(ABLicense.ValidateLicense("product", loadedLicense));
-            Assert.IsFalse(ABLicense.ValidateLicense("xxx", loadedLicense));
+            Assert.That(ABLicense.ValidateLicense("product", loadedLicense), Is.EqualTo(true));
+            Assert.That(ABLicense.ValidateLicense("xxx", loadedLicense), Is.EqualTo(false));
         }
 
         [Test]
@@ -125,10 +125,10 @@ namespace AB.License.Test
             XMLLicense license = GetLicense();
             XMLLicense loadedLicense = null;
 
-            Assert.IsTrue(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey));
+            Assert.That(ABLicense.WriteLicense(license, ABLicense.DefaultLicenseFilename, privateKey), Is.EqualTo(true));
 
             loadedLicense = ABLicense.LoadLicense(ABLicense.DefaultLicenseFilename, true);
-            Assert.IsTrue(ABLicense.IsLicenseMachineHashValid(loadedLicense));
+            Assert.That(ABLicense.IsLicenseMachineHashValid(loadedLicense), Is.EqualTo(true));
         }
 
         [Test]
@@ -136,8 +136,8 @@ namespace AB.License.Test
         {
             XMLLicense license = GetLicense();
 
-            Assert.IsTrue(ABLicense.IsLicenseProduct(license.Product, license));
-            Assert.IsFalse(ABLicense.IsLicenseProduct("xxx", license));
+            Assert.That(ABLicense.IsLicenseProduct(license.Product, license), Is.EqualTo(true));
+            Assert.That(ABLicense.IsLicenseProduct("xxx", license), Is.EqualTo(false));
         }
 
         [Test]
@@ -146,9 +146,9 @@ namespace AB.License.Test
             XMLLicense license = GetLicense();
 
             license.ExpirationDate = String.Format("{0:yyyy/MM/dd}", DateTime.Now.AddDays(1));
-            Assert.IsFalse(ABLicense.IsLicenseExpired(license));
+            Assert.That(ABLicense.IsLicenseExpired(license), Is.EqualTo(false));
             license.ExpirationDate = String.Format("{0:yyyy/MM/dd}", DateTime.Now.AddDays(-1));
-            Assert.IsTrue(ABLicense.IsLicenseExpired(license));
+            Assert.That(ABLicense.IsLicenseExpired(license), Is.EqualTo(true));
         }
 
         [Test]
