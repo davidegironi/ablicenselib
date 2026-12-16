@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.License</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.30307.0</Version>
-    <AssemblyVersion>1.2.30307.0</AssemblyVersion>
-    <FileVersion>1.2.30307.0</FileVersion>
-    <PackageVersion>1.2.30307.0</PackageVersion>
+    <Version>1.2.32306.1</Version>
+    <AssemblyVersion>1.2.32306.1</AssemblyVersion>
+    <FileVersion>1.2.32306.1</FileVersion>
+    <PackageVersion>1.2.32306.1</PackageVersion>
     <AssemblyTitle>ABLicenseL</AssemblyTitle>
     <Title>License helper</Title>
     <Product>License helper</Product>
@@ -41,19 +41,21 @@
       </PackagePath>
     </None>
   </ItemGroup>
-  <ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <Reference Include="System.Management" />
     <Reference Include="System.Security" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
-    <Reference Include="System.Security.Cryptography.Xml" Condition="'$(TargetFramework)' == 'net472'" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="6.0.1" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp3.1'">
     <PackageReference Include="System.Management" Version="5.0.0" />
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="5.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="6.0.1" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
     <PackageReference Include="System.Management" Version="8.0.0" />
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="8.0.2" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="8.0.5" />
   </ItemGroup>
 </Project>

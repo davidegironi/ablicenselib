@@ -34,8 +34,11 @@ namespace AB.License.Helpers
 
             ret = mobo_id + disc_Id;
 
-            byte[] serialb = ((MD5CryptoServiceProvider)new MD5CryptoServiceProvider()).ComputeHash(ASCIIEncoding.Default.GetBytes(ret));
-            ret = Convert.ToBase64String(serialb);
+            using (MD5 md5 = MD5.Create())
+            {
+                byte[] serialb = md5.ComputeHash(Encoding.ASCII.GetBytes(ret));
+                ret = Convert.ToBase64String(serialb);
+            }
 
             return ret;
         }
@@ -49,6 +52,10 @@ namespace AB.License.Helpers
         private static string GetPeripIdentifier(string wmiClass, string wmiProperty)
         {
             string result = "";
+#if NET5_0_OR_GREATER
+            if (!OperatingSystem.IsWindows())
+                return result;
+#endif
             System.Management.ManagementClass mc = new System.Management.ManagementClass(wmiClass);
             System.Management.ManagementObjectCollection moc = mc.GetInstances();
             foreach (System.Management.ManagementObject mo in moc)

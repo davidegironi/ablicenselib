@@ -260,27 +260,29 @@ namespace AB.License.Helpers
             Array.Copy(salt, 0, data00, psbytes.Length, salt.Length);	//concatenate the salt bytes
 
             // ---- do multi-hashing and contatenate results  D1, D2 ...  into keymaterial bytes ----
-            MD5 md5 = new MD5CryptoServiceProvider();
             byte[] result = null;
             byte[] hashtarget = new byte[HASHLENGTH + data00.Length];   //fixed length initial hashtarget
 
-            for (int j = 0; j < miter; j++)
+            using (MD5 md5 = MD5.Create())
             {
-                // ----  Now hash consecutively for count times ------
-                if (j == 0)
-                    result = data00;   	//initialize 
-                else
+                for (int j = 0; j < miter; j++)
                 {
-                    Array.Copy(result, hashtarget, result.Length);
-                    Array.Copy(data00, 0, hashtarget, result.Length, data00.Length);
-                    result = hashtarget;
-                    //Console.WriteLine("Updated new initial hash target:") ;
-                    //showBytes(result) ;
-                }
+                    // ----  Now hash consecutively for count times ------
+                    if (j == 0)
+                        result = data00;   //initialize
+                    else
+                    {
+                        Array.Copy(result, hashtarget, result.Length);
+                        Array.Copy(data00, 0, hashtarget, result.Length, data00.Length);
+                        result = hashtarget;
+                        //Console.WriteLine("Updated new initial hash target:") ;
+                        //showBytes(result) ;
+                    }
 
-                for (int i = 0; i < count; i++)
-                    result = md5.ComputeHash(result);
-                Array.Copy(result, 0, keymaterial, j * HASHLENGTH, result.Length);  //contatenate to keymaterial
+                    for (int i = 0; i < count; i++)
+                        result = md5.ComputeHash(result);
+                    Array.Copy(result, 0, keymaterial, j * HASHLENGTH, result.Length);  //contatenate to keymaterial
+                }
             }
             //showBytes("Final key material", keymaterial);
             byte[] deskey = new byte[24];
