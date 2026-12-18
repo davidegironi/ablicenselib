@@ -1,7 +1,7 @@
 About
 ===
 
-**ABLicense** is an helper licensing software library for .NET.
+**ABLicenseLib** is a .NET library for creating and validating application licenses.
 
 ## Development
 
