@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.License</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32417.1</Version>
-    <AssemblyVersion>1.2.32417.1</AssemblyVersion>
-    <FileVersion>1.2.32417.1</FileVersion>
-    <PackageVersion>1.2.32417.1</PackageVersion>
+    <Version>1.2.32418.1</Version>
+    <AssemblyVersion>1.2.32418.1</AssemblyVersion>
+    <FileVersion>1.2.32418.1</FileVersion>
+    <PackageVersion>1.2.32418.1</PackageVersion>
     <AssemblyTitle>ABLicenseL</AssemblyTitle>
     <Title>License helper</Title>
     <Product>License helper</Product>
@@ -14,10 +14,10 @@
     <Authors>Davide Gironi</Authors>
     <Company>AvioBrain</Company>
     <Copyright>Copyright (c) Davide Gironi, 2015</Copyright>
-    <RepositoryUrl>https://github.com/davidegironi/ablicense</RepositoryUrl>
+    <RepositoryUrl>https://github.com/davidegironi/ablicenselib</RepositoryUrl>
     <PackageId>AvioBrain.License</PackageId>
     <PackageTags>license, helper, library</PackageTags>
-    <PackageProjectUrl>https://github.com/davidegironi/ablicense</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/davidegironi/ablicenselib</PackageProjectUrl>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageIcon>ico_liclib.png</PackageIcon>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
