@@ -47,7 +47,7 @@ Projects scanned: 2. Package/version entries: 50.
 | System.Memory | 4.5.4 | Transitive | netcoreapp3.1 | ABLicense.csproj, ABLicense.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Memory | 4.6.3 | Transitive | net472 | ABLicense.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Numerics.Vectors | 4.6.1 | Transitive | net472 | ABLicense.Test.csproj | MIT | NuGet expression; verify package terms |
-| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABLicense.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABLicense.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Reflection.Metadata | 8.0.0 | Transitive | net472 | ABLicense.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Runtime.CompilerServices.Unsafe | 6.1.2 | Transitive | net472 | ABLicense.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Security.AccessControl | 6.0.0 | Transitive | net472, netcoreapp3.1 | ABLicense.csproj, ABLicense.Test.csproj | MIT | NuGet expression; verify package terms |
